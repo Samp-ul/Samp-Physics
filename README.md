@@ -10,6 +10,8 @@
 
 ### Your builds can <u>*finally*</u> move, time to make some pods.
 
+### UPDATE WORLDS: [CLICK HERE!](https://github.com/Samp-ul/Samp-Physics/releases/tag/Pre-Release)
+
 SampPhysics is the physics engine behind Samp Coasters. It turns blocks into pods that fall, tip over, float and bump into things! It runs on Fabric for Minecraft 26.1.2, 26.2, and 26.3.
 
 <p><em><strong>(find a full list of everything it does on <a href="https://www.curseforge.com/minecraft/mc-mods/sampphysics">CurseForge</a>)</strong></em></p>
