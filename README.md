@@ -53,12 +53,12 @@ repositories {
 
 dependencies {
     // 26.3
-    implementation "curse.maven:sampphysics-1829987:9957977"
+    implementation "curse.maven:sampphysics-1829987:10048843"
     // 26.2
-    implementation "curse.maven:sampphysics-1829987:9957962"
+    implementation "curse.maven:sampphysics-1829987:10048834"
     // 26.1.2
-    implementation "curse.maven:sampphysics-1829987:9957910"
+    implementation "curse.maven:sampphysics-1829987:10048832"
 }
 ```
 
-This is 1.0.0, so names and stuff can still change. It also doesn't render a pod's blocks! Your mod does that (the guide shows how, though it's planned in a future update).
+Have Fun! :D and go create wonderful things.
