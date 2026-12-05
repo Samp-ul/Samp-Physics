@@ -3,9 +3,9 @@
     "curseforgeUrl": "https://www.curseforge.com/minecraft/mc-mods/sampphysics/files",
     "worldUpgraderUrl": "https://github.com/Samp-ul/Samp-Physics/releases/tag/Pre-Release",
     "latest": {
-      "26.1.2": "1.0.0",
-      "26.2": "1.0.0",
-      "26.3": "1.0.0"
+      "26.1.2": "1.1.0",
+      "26.2": "1.1.0",
+      "26.3": "1.1.0"
     },
     "githubOverride": {
       "enabled": false,
@@ -13,9 +13,9 @@
       "url": "https://github.com/Samp-ul/Samp-Physics/releases/latest",
       "note": "Early release on GitHub while CurseForge reviews",
       "latest": {
-        "26.1.2": "1.0.0",
-        "26.2": "1.0.0",
-        "26.3": "1.0.0"
+        "26.1.2": "1.1.0",
+        "26.2": "1.1.0",
+        "26.3": "1.1.0"
       }
     }
   }
