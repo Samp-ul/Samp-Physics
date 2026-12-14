@@ -22,7 +22,7 @@ SampPhysics is the physics engine behind Samp Coasters. It turns blocks into pod
 
 ## Installing
 
-**Playing Samp Coasters 1.4.0?** You already have it, it comes inside the jar!
+**Playing Samp Coasters 1.5.0?** You already have it, it comes inside the jar!
 
 1. Grab the jar for your Minecraft version from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sampphysics).
 2. Put it in your `mods` folder along with [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api).
@@ -53,11 +53,11 @@ repositories {
 
 dependencies {
     // 26.3
-    implementation "curse.maven:sampphysics-1829987:10048843"
+    implementation "curse.maven:sampphysics-1829987:10307279" // 26.3"
     // 26.2
-    implementation "curse.maven:sampphysics-1829987:10048834"
+    implementation "curse.maven:sampphysics-1829987:10307266"
     // 26.1.2
-    implementation "curse.maven:sampphysics-1829987:10048832"
+    implementation "curse.maven:sampphysics-1829987:10307249"
 }
 ```
 
