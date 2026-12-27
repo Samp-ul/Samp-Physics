@@ -1,6 +1,6 @@
 <div align="center">
 
-<p align="center"><picture><img src="https://i.ibb.co/vCr2ZfP4/samp-physics.png" alt="SampPhysics" width="639"></picture></p>
+<p align="center"><picture><img src="https://i.ibb.co/vCr2ZfP4/samp-physics.png" alt="SampPhysics" width="640"></picture></p>
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/sampphysics"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/curseforge_vector.svg" alt="Available on CurseForge"></a>
@@ -8,7 +8,7 @@
   <a href="https://www.curseforge.com/minecraft/mc-mods/fabric-api"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/requires/fabric-api_vector.svg" alt="Requires Fabric API"></a>
 </p>
 
-### Your builds can <u>*finally*</u> move, time to make some pods.
+### Your builds can <u>*finally*</u> move. Time to make some pods.
 
 ### UPDATE WORLDS: [CLICK HERE!](https://github.com/Samp-ul/Samp-Physics/releases/tag/Pre-Release)
 
@@ -22,7 +22,7 @@ SampPhysics is the physics engine behind Samp Coasters. It turns blocks into pod
 
 ## Installing
 
-**Playing Samp Coasters 1.5.0?** You already have it, it comes inside the jar!
+**Playing Samp Coasters 1.6.0?** You already have it. It comes inside the jar!
 
 1. Grab the jar for your Minecraft version from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sampphysics).
 2. Put it in your `mods` folder along with [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api).
@@ -35,7 +35,7 @@ SampPhysics is a library, so your mod can make its own pods!
 - [Modder's guide](https://github.com/Samp-ul/Samp-Physics/wiki/Modding-Guide)
 - [Commands](https://github.com/Samp-ul/Samp-Physics/wiki/Commands)
 
-Add it in `build.gradle` with CurseMaven:
+Add it in `build.gradle` with CurseMaven (just keep the line for your Minecraft version):
 
 ```groovy
 repositories {
@@ -53,11 +53,11 @@ repositories {
 
 dependencies {
     // 26.3
-    implementation "curse.maven:sampphysics-1829987:10307279" // 26.3"
+    implementation "curse.maven:sampphysics-1829987:10639510"
     // 26.2
-    implementation "curse.maven:sampphysics-1829987:10307266"
+    implementation "curse.maven:sampphysics-1829987:10639506"
     // 26.1.2
-    implementation "curse.maven:sampphysics-1829987:10307249"
+    implementation "curse.maven:sampphysics-1829987:10639497"
 }
 ```
 
